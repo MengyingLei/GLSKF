@@ -1,6 +1,6 @@
 # Generalized Least Squares Kernelized Tensor Factorization (GLSKF)
 
-**Mengying Lei and Lijun Sun** · *Pattern Recognition*, 180 (2026), article 114342.
+**Mengying Lei and Lijun Sun** · *Pattern Recognition*, 180 (2026), 114342.
 
 [Journal article](https://doi.org/10.1016/j.patcog.2026.114342) · [arXiv](https://arxiv.org/abs/2412.07041) · [PDF with appendix](GLSKF.pdf)
 
