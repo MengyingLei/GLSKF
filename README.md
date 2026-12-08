@@ -6,13 +6,19 @@
 
 GLSKF fills missing entries in a tensor by combining a smooth, low-rank CP component with a locally correlated residual. In the airplane image below, the global component recovers the broad shape and color of the aircraft. The local component captures finer details such as lettering and edges.
 
-![Full-resolution airplane experiment showing the observed entries, global component, local component and completed image.](illustration/example/airplane-completion.jpg)
+<p align="center">
+  <img src="illustration/example/airplane-completion.jpg" width="80%">
+</p>
 
-*CPU reconstruction of a 512 × 512 RGB image with 90.04% of its color-channel entries missing. Both component views include the training mean for display.*
+<p align="justify">
+  <em>CPU reconstruction of a 512 × 512 RGB image with 90.04% missing entries. Both component views include the training mean for display.</em>
+</p>
 
 <p align="center">
-  <img src="illustration/example/component_RM.png" width="100%">
-  <br>
+  <img src="illustration/example/component_RM.png" width="80%">
+</p>
+
+<p align="justify">
   <em>Visualization of the global component, local component, and completed tensor across different datasets under random missingness (RM): color image inpainting (90% RM), video completion (80% RM for Hall and 95% RM for Carphone), MRI completion (90% RM), and traffic speed imputation (70% RM).</em>
 </p>
 
