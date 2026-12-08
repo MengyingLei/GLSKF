@@ -48,7 +48,7 @@ def main():
 
     # A stride of four keeps the whole airplane in view. Express the spatial
     # kernel lengths and the taper range in units of the coarser grid.
-    stride = 4
+    stride = 2
     image, mask = load_airplane(stride=stride)
     print(f"{image.shape[0]} × {image.shape[1]} RGB image, {1 - mask.mean():.2%} missing")
     np.random.seed(6)
@@ -56,8 +56,8 @@ def main():
         image, mask,
         lengthscaleU=np.full(2, 30 / stride), lengthscaleR=np.full(2, 5 / stride),
         varianceU=np.ones(2), varianceR=np.ones(2), tapering_range=20 / stride,
-        d_MaternU=3, d_MaternR=3, R=8, rho=20, gamma=5,
-        maxiter=20, K0=8, epsilon=1e-4,
+        d_MaternU=3, d_MaternR=3, R=15, rho=20, gamma=5,
+        maxiter=20, K0=14, epsilon=1e-4,
     )
     fig, _ = plot_completion(image, mask, completed, local_component, global_component)
     fig.savefig(args.output, dpi=120)

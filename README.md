@@ -10,6 +10,12 @@ GLSKF fills missing entries in a tensor by combining a smooth, low-rank CP compo
 
 *CPU reconstruction of a 512 × 512 RGB image with 90.04% of its color-channel entries missing. Both component views include the training mean for display.*
 
+<p align="center">
+  <img src="illustration/example/component_RM.png" width="100%">
+  <br>
+  <em>Visualization of the global component, local component, and completed tensor across different datasets under random missingness (RM): color image inpainting (90% RM), video completion (80% RM for Hall and 95% RM for Carphone), MRI completion (90% RM), and traffic speed imputation (70% RM).</em>
+</p>
+
 ## Run the CPU demo
 
 The example uses the image and observation mask included in the repository. In a Python environment, run
@@ -21,7 +27,8 @@ python -m pip install -r requirements.txt
 python demo_image.py
 ```
 
-The demo takes every fourth row and column of both the image and mask. It runs at 128 × 128 pixels with rank 8 and up to 20 iterations, prints PSNR in decibels, and saves the four-panel figure to `glskf-demo.png`. A run with Python 3.12, NumPy 2.3.5, and SciPy 1.17.0 reached 20.09 dB at iteration 20. To choose the output path, use `python demo_image.py --output my-result.png`.
+<!-- The demo takes every fourth row and column of both the image and mask. It runs at 128 × 128 pixels with rank 8 and up to 20 iterations, prints PSNR in decibels, and saves the four-panel figure to `glskf-demo.png`. A run with Python 3.12, NumPy 2.3.5, and SciPy 1.17.0 reached 20.09 dB at iteration 20. To choose the output path, use `python demo_image.py --output my-result.png`. -->
+For a quick demonstration, the image and mask are downsampled to 256 × 256 pixels by taking every second row and column. The demo uses a CP rank of 15 and a maximum of 20 iterations, reports PSNR (in dB), and saves the resulting four-panel figure to `glskf-demo.png`.
 
 ## Run the full image experiment
 
