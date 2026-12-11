@@ -2,9 +2,9 @@
 
 *Pattern Recognition*, 180 (2026), 114342
 
-[Journal article](https://doi.org/10.1016/j.patcog.2026.114342) · [arXiv](https://arxiv.org/abs/2412.07041) · [PDF with appendix](GLSKF.pdf)
+[Journal article](https://doi.org/10.1016/j.patcog.2026.114342) · [arXiv](https://arxiv.org/abs/2412.07041) · [PDF with appendix](https://mengyinglei.github.io/papers/GLSKF.pdf)
 
-GLSKF fills missing entries in a tensor by combining a smooth, low-rank CP component with a locally correlated residual. In the airplane image below, the global component recovers the broad shape and color of the aircraft, while the local component captures finer details such as lettering and edges.
+GLSKF fills missing entries in a tensor by combining a smooth, low-rank CP component with a locally correlated residual. In the airplane image below, the global component recovers the broad shape and color of the aircraft; the local component captures finer details such as lettering and edges.
 
 <p align="center">
   <img src="illustration/example/airplane-completion.jpg" width="80%">
@@ -49,8 +49,8 @@ Choose **Run All Cells**. The full experiment uses rank 20, seed 6, and up to 10
 
 | Notebook | Backend | Computation of the local spatial covariance products |
 | --- | --- | --- |
-| [Sparse tapering_CPU](GLSKF_sparse_cpu.ipynb) | CPU, NumPy/SciPy | Multiplies by sparse, tapered spatial covariance matrices. |
-| [Real FFT_CPU](GLSKF_fft_cpu.ipynb) | CPU, NumPy/SciPy | Precomputes the real FFT of each spatial Toeplitz kernel. |
+| [Sparse tapering](GLSKF_sparse_cpu.ipynb) | CPU, NumPy/SciPy | Multiplies by sparse, tapered spatial covariance matrices. |
+| [Real FFT](GLSKF_fft_cpu.ipynb) | CPU, NumPy/SciPy | Precomputes the real FFT of each spatial Toeplitz kernel. |
 | [Sparse_GPU](GLSKF_demo_sparse_gpu.ipynb) | GPU, CuPy | Multiplies by sparse, tapered spatial covariance matrices on the GPU. |
 | [FFT_CuPy](GLSKF_fft_gpu.ipynb) | NVIDIA GPU, CuPy | Uses the real-FFT implementation on the GPU. Install CuPy for your CUDA environment using the [CuPy installation guide](https://docs.cupy.dev/en/stable/install.html). |
 
