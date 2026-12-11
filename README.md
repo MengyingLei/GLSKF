@@ -49,9 +49,10 @@ Choose **Run All Cells**. The full experiment uses rank 20, seed 6, and up to 10
 
 | Notebook | Backend | Computation of the local spatial covariance products |
 | --- | --- | --- |
-| [Real FFT](GLSKF_optimized_rfft.ipynb) | CPU, NumPy/SciPy | Precomputes the real FFT of each spatial Toeplitz kernel. |
-| [Sparse tapering](GLSKF_optimized_tapering.ipynb) | CPU, NumPy/SciPy | Multiplies by sparse, tapered spatial covariance matrices. |
-| [CuPy](GLSKF_cupy_optimized.ipynb) | NVIDIA GPU, CuPy | Uses the real-FFT implementation on the GPU. Install CuPy for your CUDA environment using the [CuPy installation guide](https://docs.cupy.dev/en/stable/install.html). |
+| [Sparse tapering_CPU](GLSKF_sparse_cpu.ipynb) | CPU, NumPy/SciPy | Multiplies by sparse, tapered spatial covariance matrices. |
+| [Real FFT_CPU](GLSKF_fft_cpu.ipynb) | CPU, NumPy/SciPy | Precomputes the real FFT of each spatial Toeplitz kernel. |
+| [Sparse_GPU](GLSKF_demo_sparse_gpu.ipynb) | GPU, CuPy | Multiplies by sparse, tapered spatial covariance matrices on the GPU. |
+| [FFT_CuPy](GLSKF_fft_gpu.ipynb) | NVIDIA GPU, CuPy | Uses the real-FFT implementation on the GPU. Install CuPy for your CUDA environment using the [CuPy installation guide](https://docs.cupy.dev/en/stable/install.html). |
 
 ## Read the inputs and outputs
 
