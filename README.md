@@ -42,7 +42,7 @@ Install JupyterLab in the same environment and open the CPU notebook from the re
 
 ```bash
 python -m pip install jupyterlab
-python -m jupyterlab GLSKF_sparse_cpu.ipynb.ipynb
+python -m jupyterlab GLSKF_sparse_cpu.ipynb
 ```
 
 Choose **Run All Cells**. The full experiment uses rank 20, seed 6, and up to 100 iterations. With `K0 = 60`, the first local-residual update is at iteration 61. The CPU solver can also be imported with `from glskf import GLSKF`. Its arguments and return order are documented in [glskf.py](glskf.py).
@@ -62,7 +62,7 @@ All implementations employ covariance tapering for the local component. The spar
 - **Completion.** The solver returns `X, Rtensor, Mtensor` in that order. `X` retains the observed values. At missing entries, `X = Mtensor + Rtensor - train_mean`, since both returned components include the same mean. For this image experiment, `train_mean` is the mean of the positive observed intensities.
 - **PSNR.** At each iteration, the notebook clips the completion to the range from zero to the reference image maximum. It computes PSNR over the full image for each channel using that maximum as the peak, then averages the three PSNR values.
 
-The paper also evaluates traffic speed, video, and MRI completion. The bundled dataset and the three notebooks above implement the RGB image experiment. The repository also includes a [Matérn covariance illustration](illustration/plot_cov_svd.ipynb) and [earlier implementations](backup/).
+The paper also evaluates traffic speed, video, and MRI completion. The bundled dataset and the three notebooks above implement the RGB image experiment. The repository also includes a [Matérn covariance illustration](illustration/plot_cov_svd.ipynb).
 
 ## Citation
 
