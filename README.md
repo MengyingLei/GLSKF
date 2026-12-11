@@ -42,7 +42,7 @@ Install JupyterLab in the same environment and open the CPU notebook from the re
 
 ```bash
 python -m pip install jupyterlab
-python -m jupyterlab GLSKF_optimized_rfft.ipynb
+python -m jupyterlab GLSKF_sparse_cpu.ipynb.ipynb
 ```
 
 Choose **Run All Cells**. The full experiment uses rank 20, seed 6, and up to 100 iterations. With `K0 = 60`, the first local-residual update is at iteration 61. The CPU solver can also be imported with `from glskf import GLSKF`. Its arguments and return order are documented in [glskf.py](glskf.py).
@@ -53,6 +53,8 @@ Choose **Run All Cells**. The full experiment uses rank 20, seed 6, and up to 10
 | [Real FFT_CPU](GLSKF_fft_cpu.ipynb) | CPU, NumPy/SciPy | Precomputes the real FFT of each spatial Toeplitz kernel. |
 | [Sparse_GPU](GLSKF_demo_sparse_gpu.ipynb) | GPU, CuPy | Multiplies by sparse, tapered spatial covariance matrices on the GPU. |
 | [FFT_CuPy](GLSKF_fft_gpu.ipynb) | NVIDIA GPU, CuPy | Uses the real-FFT implementation on the GPU. Install CuPy for your CUDA environment using the [CuPy installation guide](https://docs.cupy.dev/en/stable/install.html). |
+
+All implementations employ covariance tapering for the local component. The sparse implementations exploit the sparsity of the tapered covariance matrices, while the FFT-based implementations exploit their Toeplitz structure on regular grids to accelerate matrix–vector products.
 
 ## Read the inputs and outputs
 
